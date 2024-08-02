@@ -1,6 +1,3 @@
-# Compare reservoir models
-***
-
 **Author:** Chus Casado Rodríguez<br>
 **Date:** 18-07-2024<br>
 
