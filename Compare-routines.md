@@ -1,6 +1,3 @@
-**Author:** Chus Casado Rodríguez<br>
-**Date:** 18-07-2024<br>
-
 ## 1 Introduction
 
 This documents summarizes the comparison of four reservoir models in a dataset of 90 reservoirs in the USA with records of both inflow, storage and outflow. The objective is to identify which reservoir model is more suitable to be included in LISFLOOD-OS, both in terms of performance and feasibility to be implemented on a global/continental scale, where data is scarce.
