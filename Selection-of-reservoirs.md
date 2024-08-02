@@ -1,6 +1,3 @@
-**Author:** Chus Casado Rodríguez<br>
-**Date:** 26-07-2023<br>
-
 **Introduction:**<br>
 In this notebook I will load different reservoir datasets (GloFAS, [GLWD](https://www.sciencedirect.com/science/article/pii/S0022169404001404) and [GRanD](https://esajournals.onlinelibrary.wiley.com/doi/full/10.1890/100125)), compare them, and select reservoirs from the GRanD dataset that aren't currently included in GloFAS. The objective is to include in GloFAS a representative proportion of the global storage capacity, that [Mulligan et al. (2020)](https://www.nature.com/articles/s41597-020-0362-5) estimate between 7,000 and 8,300 km³.
 
