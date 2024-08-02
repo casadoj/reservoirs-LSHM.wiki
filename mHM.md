@@ -1,6 +1,3 @@
-# The reservoir routine in mHM
-*** 
-
 ## Reservoir release
 
 The reservoir release at day $t$ is partitioned in a component based on the hedged demand ($\hat{D}_t$) and a component based on the inflow ($I_t$):
