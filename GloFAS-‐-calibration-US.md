@@ -30,7 +30,7 @@ Q_n' &= b \cdot Q_n & \forall \; b &\in (0.25, 2) \\
 $$
 
 
-<img src='GloFAS_reservoir_calibration.jpg' width='700'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/GloFAS_reservoir_calibration.jpg' width='700'>
 
 ***Figure 1**. LISFLOOD reservoir routine including its parameters. Parameters in orange are those fitted in GloFASv4 using discharge data in a gauging station downstream. The blue line represents the reference routine, and the blue shade the allowed variation depending on several conditions (mostly inflow).*
 
@@ -42,7 +42,7 @@ It is important to keep in mind that the calibration of the reservoir parameters
 
 In this study I have actual reservoir time series which can be used to train the reservoir routine. This allows me to add more flexibility to the calibration, i.e., more parameters to be tuned. Figure 2 shows the same LISFLOOD routine as Figure 1, but with the parameters that will be calibrated specifically for each reservoir.
 
-<img src='New_reservoir_calibration.jpg' width='700'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/New_reservoir_calibration.jpg' width='700'>
 
 ***Figure 2**. LISFLOOD reservoir routine including its parameters. Parameters in orange are those fitted in the calibrations performed in this study. The blue line represents the reference routine, and the blue shade the allowed variation depending on several conditions (mostly inflow).*
 
@@ -92,7 +92,7 @@ $$
 
 Before diving into the results of the calibration, Figure 3 shows the main use of the 93 reservoirs of this study as reported by GRanD. The counts are divided by single and multi-purpose reservoirs.
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/reservoir_main_use.jpg' width="400">
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/reservoir_main_use.jpg' width="400">
 
 ***Figure 3**. Main use of the 93 reservoirs included in the calibration, indicating whether the reservoir has a single or multiple purpose.*
 
@@ -102,7 +102,7 @@ The majority of the reservoirs of the sample are used primarily for flood contro
 
 Figure 4 shows the overall performance of the 4 parameter sets: GloFAS (as benchmark) and the 3 calibrations here performed. The figure shows the KGE regarding outflow, storage, and the combinations of those, regardless of the target variable in the calibration.
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/ecdf_KGE.jpg' width='1000'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/ecdf_KGE.jpg' width='1000'>
 
 ***Figure 4**. Overall performance of the 93 reservoirs in terms of outflow (left panel), storage (central panel), and combined outflow and storage (right panel). _SCEUA-Q_ corresponds to the univariate calibration of outflow, _SCEUA-S_ to the univariate calibration of storage, and _SCEUA-QS_ to the bivariate calibration.*
 
@@ -114,13 +114,13 @@ As it could be expected, the bivariate calibration (**SCEUA-QS**) falls in a mid
 
 Figure 5 and Figure 6 show the geographical distribution of the performance of the bivariate calibration (**SCEUA-QS**) — the highest-performing approach. Both show the KGE and its three components. Figure 5 shows performance in terms of revervoir outflow, and Figure 6 performance in terms of reservoir storage. The objective of these plots is to identify possible geographic/climatic patterns in performance.
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/maps_performance_SCEUA-QS_outflow.jpg' width='1000'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/maps_performance_SCEUA-QS_outflow.jpg' width='1000'>
 
 ***Figure 5**. Performance of the bivariate calibration in terms of **outflow**. The top, left map shows the objective function of the calibration, KGE, whereas the other three maps show the components of the KGE: r for coefficient of correlation, alpha for the quotient of the coefficients of variation, and beta for the bias (the quotient of the means). The size of the dots represents the reservoir capacity.*
 
 As commented above, the outflow KGE is overall good. There are a few reservoirs with very poor performance, most of them in the Central Southern US. Reservoir in the Western US show slightly lower performance that those in the Central and Eastern US. When looking at the components of the KGE, the main errors are in the variability (alpha) and bias (beta). All the reservoirs with poor KGE show a high positive bias, which could be an indicator of issues in the observed time series. The lack of variation is the main problem in the Eastern part, even though KGE is high.
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/maps_performance_SCEUA-QS_storage.jpg' width='1000'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/maps_performance_SCEUA-QS_storage.jpg' width='1000'>
 
 ***Figure 6**. Performance of the bivariate calibration in terms of **storage**. The top, left map shows the objective function of the calibration, KGE, whereas the other three maps show the components of the KGE: r for coefficient of correlation, alpha for the quotient of the coefficients of variation, and beta for the bias (the quotient of the means). The size of the dots represents the reservoir capacity.*
 
@@ -128,7 +128,7 @@ The performance in terms of storage is high in most of the US. Unlike outflow, t
 
 Figure 7 shows the difference in performance (KGE) between the SCEUA-QS calibration and GloFAS. Posivite $\Delta KGE$ values represent gains and negative values losses in performance. 
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/maps_improvement_SCEUA-QS_KGE.jpg' width='1000'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/maps_improvement_SCEUA-QS_KGE.jpg' width='1000'>
 
 ***Figure 7**. Comparison of the performance (in terms of KGE) between the GloFASv4 simulations and the results of the bivariate calibration. The left panel shows the change in KGE regarding outflow, and the right panel that regarding storage. Positive values mean an improvement in the new calibration, negative values a loss of performance.*
 
@@ -138,7 +138,7 @@ There is a clear pattern in the two maps above. Whereas only two reservoirs show
 
 Figure 8 is meant to find patterns in the optimized parameters depending on the main use of the reservoir. Only the main three reservoir uses are shown: flood control, hydropower and irrigation. Each plot compares the values obtained from the 3 calibrations and what would be the value of that parameter in GloFAS. As GloFAS only calibrated two parameters ($\beta$ and $\gamma$), only those parameters show dispersion. The dispersion in GloFAS $QQ_f$ is caused by the fact that I do not know how the flood outflow ($Q_f$) was derived; I have computed $QQ_f$ as the quantile of the GloFAS inflow series associated to $Q_f$. Reservoirs with a combined KGE (outflow and storage) lower than 0 were removed from the sample used to create these plots.
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/optimized_parameters.jpg' width='1200'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/optimized_parameters.jpg' width='1200'>
 
 ***Figure 8**. Parameters of the LISFLOOD reservoir routine in GloFAS and the three calibrations. The boxplots show the variation among the reservoirs whose main use is flood control, hydropower and irrigation. To avoid spurious parameterizations, reservoirs with a combined KGE (outflow & storage) lower than 0 were removed.*
 
@@ -150,7 +150,7 @@ Differences among the three main reservoir uses are very subtle. When looking at
 
 The maps in Figure 9 try to find geographical patterns in the parameters optimized in the SCEUA-QS calibration. As in Figure 8, reservoirs with poor performance (combined KGE lower than 0) were removed. The colour scales represent the search range set up in the calibration.
 
-<img src='../results/reservoirs/LISFLOOD/calibration/plots/maps_parameters_SCEUA-QS.jpg' width='1000'>
+<img src='https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/LISFLOOD/calibration/plots/maps_parameters_SCEUA-QS.jpg' width='1000'>
 
 ***Figure 9**. Maps of the parameters optimized in the calibration SCEUA-QS. To avoid spurious parameterizations, reservoirs with a combined KGE (outflow & storage) lower than 0 were removed.*
 
