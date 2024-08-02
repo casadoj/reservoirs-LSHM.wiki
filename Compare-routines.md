@@ -63,7 +63,7 @@ The advantage of this routine is its simplicity, as it has a single model parame
 
 As an example, Figure 1 compares the daily values of storage, outflow and inflow for the observed data (blue dots) and the default simulation of the linear model for reservoir 355. The simplicity of this approach is particularly clear in the storage-outflow scatter plot, where the observation shows some scatter, but the simulation is a straight line.
 
-<img src="../results/ResOpsUS/linear/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/linear/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
 
 ***Figure 1**. Comparison of the observed (blue) and default simulation (orange) of reservoir 355 with the linear model.*
 
@@ -102,7 +102,7 @@ As the linear reservoir, the LISFLOOD routine is often a univocal relation betwe
 
 Figure 2 shows a comparison of the observation and default simulation of the LISFLOOD reservoir model for reservoir 355.
 
-<img src="../results/ResOpsUS/lisflood/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/lisflood/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
 
 ***Figure 2**. Comparison of the observed (blue) and default simulation (orange) of reservoir 355 with the LISFLOOD model.*
 
@@ -136,7 +136,7 @@ Similarly to LISFLOOD, this routine needs to specify some storage and outflow li
 
 The benefit of the Hanazaki model in comparison with LISFLOOD is that it enhances storing water when inflow is small. The relation between storage and outflow is now bivocal instead of univocal. This routine is able to reproduce a larger dispersion in the inflow-outflow scatter plot, whereas LISFLOOD or the linear model where mostly lines.
 
-<img src="../results/ResOpsUS/hanazaki/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/hanazaki/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
 
 ***Figure 3**. Comparison of the observed (blue) and default simulation (orange) of reservoir 355 with the Hanazaki model.*
 
@@ -192,7 +192,7 @@ Following the procedure in [Shrestha et al. (2024)](https://agupubs.onlinelibrar
 
 The storage-outflow scatter plot in Figure 4 shows the different approach in this routine. The relationship between these two variables is not any more a clear function, but it is based on demands, which explains the dispersion in the scatter plot. The limitation of this routine is the amount of parameters to be fitted, and the need to estimate a demand time series.
 
-<img src="../results/ResOpsUS/mhm/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/mhm/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
 
 ***Figure 4**. Comparison of the observed (blue) and default simulation (orange) of reservoir 355 with the mHM model.*
 
@@ -253,7 +253,7 @@ calibrate --config-file ./src/lisfloodreservoirs/config.yml
 
 Figure 5 shows the performance in terms of KGE for the Linear reservoir in the four runs (different colour lines) for the three variables (each of the panels).
 
-<img src="../results/ResOpsUS/linear/ecdf_KGE.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/linear/ecdf_KGE.jpg" width="800">
 
 ***Figure 5**. Empirical cumulative density curves of KGE for the linear reservoir in the four runs.*
 
@@ -263,7 +263,7 @@ The default parameterization of the linear reservoirs performs better in terms o
 
 The box plots in Figure 6 show the variability over the 90 reservoirs of the single model parameter in the linear reservoir (the residence time) for the four runs.
 
-<img src="../results/ResOpsUS/linear/parameters_boxplot.jpg" width="300">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/linear/parameters_boxplot.jpg" width="300">
 
 ***Figure 6**. Comparison of the model parameters of the linear reservoir in the four runs. The dotted lines represents the calibration range.*
 
@@ -275,7 +275,7 @@ The default parameter tends to be larger than those obtained in the calibration 
 
 Figure 7 shows the performance in terms of KGE for the LISFLOOD reservoir in the four runs (different colour lines) for the three variables (each of the panels).
 
-<img src="../results/ResOpsUS/lisflood/ecdf_KGE.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/lisflood/ecdf_KGE.jpg" width="800">
 
 ***Figure 7**. Empirical cumulative density curves of KGE for the Lisflood reservoir in the four runs.*
 
@@ -285,7 +285,7 @@ The conclusions are similar to those presented for the linear reservoir. The def
 
 Figure 8 compares the model parameters in the LISFLOOD reservoir routine for the four runs.
 
-<img src="../results/ResOpsUS/lisflood/parameters_boxplot.jpg" width="1800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/lisflood/parameters_boxplot.jpg" width="1800">
 
 ***Figure 8**. Comparison of the model parameters of the Lisflood reservoir in the four runs. The dotted lines represents the calibration range.*
 
@@ -300,7 +300,7 @@ Figure 8 compares the model parameters in the LISFLOOD reservoir routine for the
 
 Figure 9 shows the performance in terms of KGE for the Hanazaki reservoir in the four runs (different colour lines) for the three variables (each of the panels).
 
-<img src="../results/ResOpsUS/hanazaki/ecdf_KGE.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/hanazaki/ecdf_KGE.jpg" width="800">
 
 ***Figure 9**. Empirical cumulative density curves of KGE for the Hanazaki reservoir in the four runs.*
 
@@ -310,7 +310,7 @@ As in the previous reservoir models, the default parameterization performs bette
 
 Figure 10 compares the model parameters in the Hanazaki reservoir routine for the four runs.
 
-<img src="../results/ResOpsUS/hanazaki/parameters_boxplot.jpg" width="1500">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/hanazaki/parameters_boxplot.jpg" width="1500">
 
 ***Figure 10**. Comparison of the model parameters of the Hanazaki reservoir in the four runs. The dotted lines represents the calibration range.*
 
@@ -330,7 +330,7 @@ Figure 10 compares the model parameters in the Hanazaki reservoir routine for th
 
 Figure 11 shows the performance in terms of KGE for the mHM reservoir in the four runs (different colour lines) for the three variables (each of the panels).
 
-<img src="../results/ResOpsUS/mhm/ecdf_KGE.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/mhm/ecdf_KGE.jpg" width="800">
 
 ***Figure 11**. Empirical cumulative density curves of KGE for the mHM reservoir in the four runs.*
 
@@ -340,7 +340,7 @@ As in the other models, the default parameterization of mHM performs better in t
 
 Figure 12 compares the model parameters in the mHM reservoir routine for the four runs.
 
-<img src="../results/ResOpsUS/mhm/parameters_boxplot.jpg" width="1500">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/mhm/parameters_boxplot.jpg" width="1500">
 
 ***Figure 12**. Comparison of the model parameters of the mHM reservoir in the four runs. The dotted lines represents the calibration range.*
 
@@ -360,9 +360,9 @@ Figure 12 compares the model parameters in the mHM reservoir routine for the fou
 
 Figure 13 is a reorganization of the line plots in figures 5, 7, 9 and 11 to compare the performance of the four reservoir models.
 
-<img src="../results/ResOpsUS/ecdf_KGE_default.jpg" width="800">
-<img src="../results/ResOpsUS/ecdf_KGE_SCEUA-S.jpg" width="800">
-<img src="../results/ResOpsUS/ecdf_KGE_SCEUA-Q.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/ecdf_KGE_default.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/ecdf_KGE_SCEUA-S.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/ecdf_KGE_SCEUA-Q.jpg" width="800">
 
 ***Figure 13**. Comparison of the performance of the four reservoir models (colour lines) for each of the runs (rows) and variables (columns).*
 
@@ -378,19 +378,19 @@ The **calibration of outflow** (bottom row) yields slightly different results. m
 
 Just to give an impresion on how the calibration affected the reservoir behaviour, the four figures below compare the observed data with the simulation after calibrating storage for the reservoir 355 (similar as figures 1-4, but this time parameters are calibrated instead of default).
 
-<img src="../results/ResOpsUS/linear/calibration/storage/355_scatter.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/linear/calibration/storage/355_scatter.jpg" width="800">
 
 ***Figure 14**. Comparison of the observed (blue) and simulated (orange) of reservoir 355 with the linear model and the parameters obtained from the storage calibration.*
 
-<img src="../results/ResOpsUS/lisflood/calibration/storage/355_scatter.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/lisflood/calibration/storage/355_scatter.jpg" width="800">
 
 ***Figure 15**. Comparison of the observed (blue) and simulated (orange) of reservoir 355 with the LISFLOOD model and the parameters obtained from the storage calibration.*
 
-<img src="../results/ResOpsUS/hanazaki/calibration/storage/355_scatter.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/hanazaki/calibration/storage/355_scatter.jpg" width="800">
 
 ***Figure 16**. Comparison of the observed (blue) and simulated (orange) of reservoir 355 with the Hanazaki model and the parameters obtained from the storage calibration.*
 
-<img src="../results/ResOpsUS/mhm/calibration/storage/355_scatter.jpg" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/mhm/calibration/storage/355_scatter.jpg" width="800">
 
 ***Figure 14**. Comparison of the observed (blue) and simulated (orange) of reservoir 355 with the mHM model and the parameters obtained from the storage calibration.*
 
