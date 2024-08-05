@@ -26,6 +26,8 @@ Before analysing the performance of the simulations, I had a look at the calibra
 
 ![Calibrated parameters](https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/parameters/parameters_calibration_maps.jpg)
 
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/parameters/parameters_calibration_maps.jpg" width="600">
+
 ***Figure 2**. Values of the LISFLOOD reservoir parameters calibrated in GloFASv4. The size of the dots corresponds to the total reservoir capacity.*
 
 Both parameters take values throughout the whole search range (0-1 for _adjustNormalFlood, 0.25-2 for ReservoirRnormqMult_). Whereas _adjustNormalFlood_ has a tendency towards central values, _ReservoirRnormqMult_ often takes extreme values. 
