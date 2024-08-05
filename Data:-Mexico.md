@@ -4,7 +4,30 @@
 
 CONAGUA (Comisión Nacional del Agua) offers publicly daily time series of 210 reservoirs: [link](https://sih.conagua.gob.mx/presas.html)
 
-I found somwhere (I forgot where) a table of attributes of those 210 reservoirs, including the level and storage at maximum ordinary operation and maximum extraordinary operations.
+I found somewhere (I forgot where) a table of attributes of those 210 reservoirs, including the level and storage at maximum ordinary operation and maximum extraordinary operations.
+
+Each dam in Mexico has an acronym that identifies it (I name it the key), instead of using ID numbers. I will find the connection between the dam key with the ID in GRanD, so this dataset can be merged with other datasets (USA, Spain...).
+
+### Attributes
+
+The dam catalogue includes the following attributes:
+
+* dam_ID: dam identification number
+* key: dam short name
+* name: dam name
+* lat: latitude (epsg:4326)
+* lon: longitude (epsg:4326)
+* Z: elevation (masl)
+* state:		
+* city:		
+* cat_ID: catchment identification number
+* catchment: catchment name
+* reg_ID: hydrological region identification number
+* region: hydrological region name
+
+### Time series
+
+
 
 ## GRanD
 
