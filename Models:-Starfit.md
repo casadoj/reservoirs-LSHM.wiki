@@ -42,7 +42,7 @@ Each of the NOR harmonics has 5 parameters: 3 defining the harmonic ($A$, $B$, $
 
 To fit these functions only the 3 extreme values for each week of the year are used. Figure 1 clarifies the procedure. It shows the observed reservoir filling for each of the 52 weeks of the year. The highest 3 values for each week (green dots) are used to fit the upper bound of the NOR, and the lowest 3 values (red dots) to fit the lower bound of the NOR.
 
-<img src="../results/ResOpsUS/starfit/355_NOR.jpg" width="600">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/starfit/355_NOR.jpg" width="600">
 
 ***Figure 1**. Fitted normal operating range (NOR) for reservoir 355.*
 
@@ -85,7 +85,7 @@ $$R_t = \max \left( \min \left( R_t, I_t + S_t \right), I_t + S_t - S \right)$$
 
 In total, the release model has 9 parameters: 4 related to the harmonic function ($d$, $e$, $f$, $g$), 3 to the linear model ($h$, $i$, $j$), and the minimum and maximum releases ($R_{min}$, $R_{max}$). Unlike the storage model, the release model is fitted using the complete set of available weekly releases. Figure 2 shows the harmonic and linear functions of release fitted for reservoir 355.
 
-<img src="../results/ResOpsUS/starfit/355_release.jpg" width="900">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/starfit/355_release.jpg" width="900">
 
 ***Figure 2**. Fitted release model for reservoir 355. On the left panel, the harmonic, minimum and maximum releases are shown against weekly observations. On the right panel, the linear model of release residuals based on standardised inflow (X axis) and storage availability (colour lines).*
 
@@ -129,7 +129,7 @@ The results of fitting the release model are available at _Z:/nahaUsers/casadje/
 
 I have run the Starfit model using the fitted parameters and two input data: the observed inflow daily time series, and the observed storage at the beginning of the simulation. 
 
-<img src="../results/ResOpsUS/starfit/355_line.jpg" width="900">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/starfit/355_line.jpg" width="900">
 
 ***Figure 3**. Simulation of reservoir 355 with the fitted Starfit model compared with observations.*
 
@@ -137,7 +137,7 @@ This run is comparable to the bivariate calibration of the other reservoir model
 
 Figure 4 shows the comparison of the performance of Starfit with respect to the other 4 reservoirs models included in `lisflood-reservoirs`.
 
-<img src="../results/ResOpsUS/ecdf_KGE_SCEUA-QS.jpg" width="900">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/ecdf_KGE_SCEUA-QS.jpg" width="900">
 
 ***Figure 3**. Simulation of reservoir 355 with the fitted Starfit model, compared with observations.*
 
