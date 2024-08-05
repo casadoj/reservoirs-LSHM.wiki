@@ -179,7 +179,7 @@ print('no. reservoirs (V > 100 hm³):\t\t{0}'.format((glofas.stor >= min_volume)
 
 
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_of_reservois/reservoirs_glofas.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_glofas.png)
     
 
 
@@ -248,7 +248,7 @@ print('no. reservoirs (V > 500 hm³):\t{0}'.format((glwd.VOLUME_MCM >= 500).sum(
 
 
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_of_reservois/reservoirs_glwd.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_glwd.png)
     
 
 
@@ -332,7 +332,7 @@ print('GRanD (V >= {0} hm³):\t{1} reservoirs\t\t{2:.0f} hm³ ({3:.1f}%)'.format
 
 
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_of_reservois/reservoirs_grand.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand.png)
     
 
 
@@ -530,7 +530,7 @@ grand_new_v.to_csv(f'{path_out}GRanD_selection_storage.csv')
 
 
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_of_reservois/reservoirs_grand_to_add_storage.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand_to_add_storage.png)
     
 
 
@@ -549,7 +549,7 @@ grand_new_a.to_csv(f'{path_out}GRanD_selection_catchment_area.csv')
 
 
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_of_reservois/reservoirs_grand_to_add_catchment.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand_to_add_catchment.png)
     
 
 
@@ -570,7 +570,7 @@ grand_new_dor.to_csv(f'{path_out}GRanD_selection_regulation.csv')
 
 
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_of_reservois/reservoirs_grand_to_add_regulation.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand_to_add_regulation.png)
     
 
 
