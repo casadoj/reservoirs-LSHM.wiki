@@ -14,7 +14,7 @@ I've noticed that the reservoir storage capacity in GloFAS (taken from GLWD), GR
 
 To limit this uncertainty, I have compared the values of total capacity from three data sets (GloFAS, GRanD and ResOpsUS) and manually select for each reservoir whether GRanD or GloFAS is the data source more coherent when comparing against the observations from ResOpsUS. The plot below compares the maximum observed storage (ResOpsUS) against the total reservoir capacity reported both in GloFAS and GRanD. The Spearman correlation coefficient ($R^2$) gives an idea of the coherence between each pair of data sets.
 
-<img src='https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/parameters/scatter_capacity.jpg' width="600">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/reservoirs/timeseries/GloFAS/parameters/scatter_capacity.jpg" width="600">
 
 ***Figure 1**. Scatter plots of total reservoir capacity in three different data sets: ResOpsUS, GRanD and GloFAS.*
 
