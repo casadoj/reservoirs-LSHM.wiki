@@ -64,9 +64,9 @@ Following the analysis of [Steyaert and Condon (2023)](https://hess.copernicus.o
 
 The analysis was done for all the reservoirs, but here I show only three cases. The plots below show the comparison of the observed and simulated time series in its original form, and in the trend, seasonality and residual components. Each of the time series show the performance in terms of the KGE and its components. The dotted, vertical lines show the reservoir storage limits.
 
-<img src='https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/storage/decomposition/064.jpg'>
-<img src='https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/storage/decomposition/107.jpg'>
-<img src='https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/storage/decomposition/169.jpg'>
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/storage/decomposition/064.jpg">
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/storage/decomposition/107.jpg">
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/main/results/reservoirs/timeseries/GloFAS/storage/decomposition/169.jpg">
 
 ***Figure 5**. Time series of reservoir storage and their decomposition in trend, seasonality and residuals. The dotted, vertical lines show the reservoir storage limits used in the LISFLOOD reservoir routine.*
 
