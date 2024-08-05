@@ -1,6 +1,3 @@
-# Reservoir Operations Spain (ResOpsES)
-***
-
 This document explains the process of creation of the data set _Reservoir Operations Spain_ (ResOpsES) that will be later on to train the LISFLOOD reservoir routine.
 
 ## Input data
