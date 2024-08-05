@@ -27,14 +27,16 @@ The dam catalogue includes the following attributes:
 
 ### Time series
 
-date: date with daily resolution
-Z_MASL: reservoir level (meters above sea level)
-V_MCM: reservoir storage (million cubic meters)
-A_HA: reservoir area (hectare)
-SLUICE_CMS: outflow from sluices (cubic meters per second)
-SPILL_CMS: outflow from spillway (cubic meters per second)
-EVAP_MM: evaporation (milimeters)
-PRECIP_MM: precipitation (milimeters)
+The daily time series contain the following variables:
+
+* date: date with daily resolution
+* Z_MASL: reservoir level (meters above sea level)
+* V_MCM: reservoir storage (million cubic meters)
+* A_HA: reservoir area (hectare)
+* SLUICE_CMS: outflow from sluices (cubic meters per second)
+* SPILL_CMS: outflow from spillway (cubic meters per second)
+* EVAP_MM: evaporation (milimeters)
+* PRECIP_MM: precipitation (milimeters)
 
 ## GRanD
 
