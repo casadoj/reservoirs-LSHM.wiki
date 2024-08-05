@@ -176,12 +176,7 @@ print('no. reservoirs (V > 100 hm³):\t\t{0}'.format((glofas.stor >= min_volume)
     total reservoir volume in GloFAS:	4588500 hm³ (60.0%)
     no. reservoirs (V > 100 hm³):		683
     
-
-
-    
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_glofas.png)
-    
-
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservoirs/reservoirs_glofas.png)
 
 ***Figure 1**. Reservoirs included in GloFAS. The size of the dots represents the storage capacity. Blue dots are reservoirs whose source is GLWD, whereas the source of red dots is GRanD.*
 
@@ -244,13 +239,8 @@ print('no. reservoirs (V > 500 hm³):\t{0}'.format((glwd.VOLUME_MCM >= 500).sum(
     no. reservoirs in GLWD:		654
     total reservoir volume in GLWD:	4615220 hm³ (60.3%)
     no. reservoirs (V > 500 hm³):	654
-    
-
-
-    
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_glwd.png)
-    
-
+        
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservoirs/reservoirs_glwd.png)
 
 ***Figure 2**. Reservoirs in the GLWD data set. The dot size indicates the storage capacity.*
 
@@ -328,14 +318,9 @@ print('GRanD (V >= {0} hm³):\t{1} reservoirs\t\t{2:.0f} hm³ ({3:.1f}%)'.format
 
     GRanD:			7320 reservoirs		6881025 hm³ (89.9%)
     GRanD (V >= 100 hm³):	3328 reservoirs		6750745 hm³ (88.2%)
+       
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservoirs/reservoirs_grand.png)
     
-
-
-    
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand.png)
-    
-
-
 ***Figure 3**. Dams included in the GRanD data set. The size of the dots represents the storage capacity of the reservoir and the colour the degree of regulation (red for stronger regulation).*
 
 The GRanD data set includes more than 10 times more dams/reservoirs than either GloFAS or GLWD. However, less than a half (3328) of those reservoirs have a capacity of at least 100 hm³. These subset of reservoirs account for 88.2% of the global storage capacity (28.2% more than GloFAS).
@@ -527,13 +512,9 @@ grand_new_v = select_reservoirs(grand_new, 'CAP_MCM', 'CAP_MCM', target_volume, 
 plt.savefig(f'{path_out}GRand_selection_storage.jpg', dpi=300, bbox_inches='tight')
 grand_new_v.to_csv(f'{path_out}GRanD_selection_storage.csv')
 ```
-
-
+  
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservoirs/reservoirs_grand_to_add_storage.png)
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand_to_add_storage.png)
-    
-
-
 ***Figure 4**. Selection of GRanD reservoirs to be added in GloFAS based on storage capacity. The size of the dots represents the storage.*
 
 **Catchment area**
@@ -546,13 +527,9 @@ grand_new_a = select_reservoirs(grand_new, sort='CATCH_SKM', storage='CAP_MCM', 
 plt.savefig(f'{path_out}GRand_selection_catchment_area.jpg', dpi=300, bbox_inches='tight')
 grand_new_a.to_csv(f'{path_out}GRanD_selection_catchment_area.csv')
 ```
-
-
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand_to_add_catchment.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservoirs/reservoirs_grand_to_add_catchment.png)
     
-
-
 ***Figure 5**. Selection of GRanD reservoirs to be added in GloFAS based on catchment area. The size of the dots represents the storage and the colour the catchment area (red for smaller catchments).*
 
 **Degree of regulation**
@@ -567,13 +544,9 @@ grand_new_dor = select_reservoirs(grand_new, sort='DOR_PC', storage='CAP_MCM', t
 plt.savefig(f'{path_out}GRand_selection_catchment_regulation.jpg', dpi=300, bbox_inches='tight')
 grand_new_dor.to_csv(f'{path_out}GRanD_selection_regulation.csv')
 ```
-
-
     
-![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservois/reservoirs_grand_to_add_regulation.png)
+![png](https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/selection_reservoirs/reservoirs_grand_to_add_regulation.png)
     
-
-
 ***Figure 6**. Selection of GRanD reservoirs to be added in GloFAS based on the degree of regulation. The size of the dots represents the storage and the colour the degree of regulation (red for stronger regulation).*
 
 As it could be expected, the **selection of reservoirs based on the storage capacity** is the option that requires fewer points to be added. Since we prioritize large reservoirs, we reach the target volume with fewer points. The geographical distributions is relatively even compared with the other two approaches. The amount of reservoirs to be added in Europe and North America is notably smaller. The biggest accumulation of new reservoirs is located in Southeast Asia.
