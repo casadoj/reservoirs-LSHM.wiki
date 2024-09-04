@@ -90,7 +90,8 @@ Both conditions were selected subjectively. The condition on storage proved to b
 
 In a first version, ResOpsES will include only the 304 reservoirs that fulfill the two conditions and for which records are available, because these are the reservoirs with all the information needed to train the reservoir routines. In the future, the dataset can be extended to the 509 reservoirs that fulfill the conditions; since records are not available for these reservoirs, they will only be used as PUB (prediction in ungauged basins).
 
-<img src='map_selected_reservoirs.jpg' width='700'>
+
+<img src=https://github.com/casadoj/lisflood-reservoirs/blob/main/notebook/ResOpsES/map_selected_reservoirs.jpg width='700'>
 
 ***Figure 1**. Map of the 304 reservoirs included in the ResOpsES dataset. The size of the dots represent reservoir storage, and the colour the catchment area (yellow for smaller and purple for larger catchments).*
 
