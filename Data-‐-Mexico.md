@@ -25,6 +25,8 @@ The dam catalogue includes the following attributes:
 * reg_ID: hydrological region identification number
 * region: hydrological region name
 
+> **Interesting!** This data set includes time series of reservoir area, which can be used to validate the estimation of reservoir area in `Basemodel.estimate_area()`. Besides, the division of outflow in sluices and spillway is not present in other data sets.
+
 ### Time series
 
 The daily time series contain the following variables:
