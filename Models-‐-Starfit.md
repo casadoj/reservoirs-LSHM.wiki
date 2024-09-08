@@ -77,7 +77,7 @@ $$
 
 > The actual release is capped by a maximum ($R_{max}$). In the original implementation, this maximum release is the 95% quantile of daily inflows. I have changed this definition to the 99% quantile because the previous value did not work well in simulation mode.
 
-* **Above NOR**, the release tries to bring back the reservor to a normal status by releasing the sum of the inflow and the excess volume.
+* **Above NOR**, the release tries to bring back the reservoir to a normal status by releasing the sum of the inflow and the excess volume.
 
 The above calculated release ($R_t$ ) needs to be checked in terms of mass balance:
 
