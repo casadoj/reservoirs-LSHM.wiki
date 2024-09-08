@@ -371,7 +371,7 @@ In the simulation with **default parameters** (top row) Hanazaki and mHM slightl
 
 It is when parameters are calibrated that the differences between models emerge. The **calibration of storage** (middle row) shows large differences in performance. The mHM model stands out as the best approach when looking at the combination of outflow and storage. It is the best model simulating outflow, and is on par with Hanazaki in simulating storage. The calibration of the linear model could not enhance the performance as the other routines, probably due to it being the most stiff calibration as it only has one parameter.
 
-The **calibration of outflow** (bottom row) yields slightly different results. mHM is still the best model when looking at the combination of outflow and storage, but now LISFLOOD is the second best modetl. The performance in terms of outflow is very similar over models, even though the linear is again the model with the smallest improvement due to the calibration. As explained before, the calibration of outflow hinders the performance in terms of storage; this is particularly noticeable for the hanazaki and linear models.
+The **calibration of outflow** (bottom row) yields slightly different results. mHM is still the best model when looking at the combination of outflow and storage, but now LISFLOOD is the second best model. The performance in terms of outflow is very similar over models, even though the linear is again the model with the smallest improvement due to the calibration. As explained before, the calibration of outflow hinders the performance in terms of storage; this is particularly noticeable for the hanazaki and linear models.
 
 #### 4.5.2 Qualitative
 
