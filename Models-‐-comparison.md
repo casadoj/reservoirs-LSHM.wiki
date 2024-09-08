@@ -44,7 +44,7 @@ The linear reservoir models the outflow ($Q_t$) as a linear function of the curr
 
 $$Q_t = \frac{V_t}{T}$$
 
-The only parameter is the residence time ($T$). It represents the time that a drop of water would on average stay in the reservoir. The default value can be estimated from the storage capacity ($V_tot$, in m3) and the mean inflow ($\bar{I}$, in m3/day):
+The only parameter is the residence time ($T$). It represents the time that a drop of water would on average stay in the reservoir. The default value can be estimated from the storage capacity ($V_{tot}$, in m3) and the mean inflow ($\bar{I}$, in m3/day):
 
 $$T = \frac{V_{tot}}{\bar{I}} [\text{days}]$$
 
@@ -95,7 +95,7 @@ In the calibration I have performed here, I have allowed maximum flexibility to 
 | $\epsilon$ | Ratio between normal and flood outflows | -  | 0.001     | 0.999   | $\frac{Q_f}{\bar{I}}$ |
 | $k$   | Release coefficient | -  | 1     | 5   | 1.2 |
 
-As the linear reservoir, the LISFLOOD routine is often a univocal relation between storage and outflow, which is not realistic. Above the normal zone, there are some limitations to the outflow based on the inflow which allows for some deviations from this univocal behaviour. It should be a more flexible routine, as the number of parameters is larger, but that is also a drawback, since those parameter need to be fitted.
+As the linear reservoir, the LISFLOOD routine is often a univocal relation between storage and outflow, which is not realistic. Above the normal zone, there are some limitations to the outflow based on the inflow which allows for some deviations from this univocal behaviour. It should be a more flexible routine, as the number of parameters is larger, but that is also a drawback, since those parameters need to be fitted.
 
 Figure 2 shows a comparison of the observation and default simulation of the LISFLOOD reservoir model for reservoir 355.
 
@@ -200,7 +200,9 @@ For each reservoir model, I have run 4 simulations. In all cases, the input is t
 In all the runs I have fixed the values of total storage capacity, minimum storage and minimum outflow. There is some uncertainty in key values like the total storage capacity; the reported values in GRanD, GLWD (the source used in GloFASv4) and the observations do not match in many reservoirs. To remove this issue, I have defined these three values as follows:
 
 $$V_{\text{tot}} = max \left( V_t \right)$$
+
 $$V_{\text{min}} = max \left( 0, min \left( V_t \right) \right)$$
+
 $$Q_{\text{min}} = max \left( 0, min \left( I_t \right) \right)$$
 
 #### 3.2.1 Default parameters
