@@ -18,8 +18,8 @@ The dam catalogue includes the following attributes:
 * lat: latitude (epsg:4326)
 * lon: longitude (epsg:4326)
 * Z: elevation (masl)
-* state:		
-* city:		
+* state:
+* city:
 * cat_ID: catchment identification number
 * catchment: catchment name
 * reg_ID: hydrological region identification number
