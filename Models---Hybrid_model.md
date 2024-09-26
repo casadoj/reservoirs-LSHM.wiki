@@ -8,7 +8,7 @@ This document explains the development of the calibration of the model routines 
 
 The library `NeuralHydrology` contains a specific class (`HybridModel`) designed to apply parameter learning on a conceptual model. This class combines a deep learning model with a conceptual model implemented in PyTorch. The deep learning model consists of a LSTM and a fully-connected layer and has the objective of estimating the parameters of the conceptual model. The conceputal model is in our case the reservoir routine; it uses the inflow time series and the estimated model parameters to predict the reservoir behaviour. The scheme below shows the general structure: LSTM, FC and conceptual. 
 
-<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/hybrid_model/scheme_hybrid_model.jpg" width="500">
+<img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/docs/hybrid_model/scheme_hybrid_model.JPG" width="500">
 
 ***Figure 1**. Scheme of the hybrid model. $X_d$ and $X_s$ are, respectively, the dynamic and static inputs to the parameter estimation part of the hybrid model. $X_{d,c}$ are the dynamic inputs to the conceptual model. $\hat{y}$ is the output time series. The brackets represent the dimensions of the tensors.*
 
