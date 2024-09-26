@@ -8,7 +8,7 @@ This document explains the development of the calibration of the model routines 
 
 The library `NeuralHydrology` contains a specific class (`HybridModel`) designed to apply parameter learning on a conceptual model. This class combines a deep learning model with a conceptual model implemented in PyTorch. The deep learning model consists of a LSTM and a fully-connected layer and has the objective of estimating the parameters of the conceptual model. The conceputal model is in our case the reservoir routine; it uses the inflow time series and the estimated model parameters to predict the reservoir behaviour. The scheme below shows the general structure: LSTM, FC and conceptual. 
 
-<img src="./images/scheme_hybrid_model.jpg" title="Hybrid model" width="500">
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/ResOpsES/docs/hybrid_model/scheme_hybrid_model.jpg" width="500">
 
 ***Figure 1**. Scheme of the hybrid model. $X_d$ and $X_s$ are, respectively, the dynamic and static inputs to the parameter estimation part of the hybrid model. $X_{d,c}$ are the dynamic inputs to the conceptual model. $\hat{y}$ is the output time series. The brackets represent the dimensions of the tensors.*
 
@@ -109,13 +109,13 @@ I have performed multiple trainings varying one of these hyperparameters at a ti
 
 Figure 2 shows the performance of the training and validation sets over the epochs. The best epoch with the highest median KGE in the validation set is the fifth (KGE=0.242). This epoch has a median KGE of 0.845 in the training set, which denotes overfitting. As long as the training proceeds, the performance in the training set improves both in terms of median value and the dispersion. On the contrary, the performance of the validation set barely improves, which indicates that the model is not transferring well to the validation catchments.
 
-<img src="./images/performance_boxplot.jpg" title="Boxplot performance" width="400">
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/ResOpsES/docs/hybrid_model/performance_boxplot.jpg" width="400">
 
 ***Figure 2**. Evolution of performance over the training epochs in the train and validation sets.*
 
 Figure 3 shows the location of the reservoirs and their performance. It is clear that the majority of the bad performing reservoirs are in the validation set, but there is not a clear geographical pattern.
 
-<img src="./images/performance_map_epoch005.png" title="Map performance" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/ResOpsES/docs/hybrid_model/performance_map_epoch005.png" width="800">
 
 ***Figure 3**. Geographical distribution of the model performance for the best epoch. Circles represent reservoirs in the training set, and triangles those in the validation set.*
 
@@ -125,7 +125,7 @@ The deep learning part of the hybrid model estimates a parameter value for every
 
 Figure 4 aims at illustrating this fact. It compares the simulated time series with the inputs/observed timeseries. The top panel compares the estimated parameter value (residence time) agains the dynamic inputs, just to get an intuition of the influence of the dynamic inputs in the variation of the estimated parameters. Since this is a version of the conceptual model that targets storage, it does not generate an outflow time series, that is why the central panel does not include. 
 
-<img src="./images/372.jpg" title="Reservoir 372" width="800">
+<img src="https://github.com/casadoj/lisflood-reservoirs/tree/ResOpsES/docs/hybrid_model/images/372.jpg" width="800">
 
 ***Figure 4**. Comparison of the model simulation and observations for reservoir 372. Top panel for the model parameter residence time ($T$), central panel for outflow and lower panel for storage.*
 
@@ -135,7 +135,7 @@ The estimated residence time shows spikes at even distance. I have analysed this
 
 The variation of the estimated model parameter with time occurs in all reservoirs. Figure 5 are boxplots of the time series of the model parameter for the 33 reservoirs in the validation set. For comparison, the black dot represents the degree of regulation (in days) reported by GRanD, as a proxy of residence time.
 
-<img src="./images/boxplot_parameters.jpg" title="Boxplot parameters" width="800">
+<img src="./images/boxplot_parameters.jpg" width="800">
 
 ***Figure 5**. Comparison of the model simulation and observations for reservoir 372. Top panel for the model parameter residence time ($T$), central panel for outflow and lower panel for storage.*
 
