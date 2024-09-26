@@ -1,6 +1,6 @@
 ## 1 Introduction
 
-This document explains the development of the calibration of the model routines using a parameter learning framework. At the moment, I have only tested this approach with the linear reservoir, to simplify the implementation as it is the simplest routine.
+This document explains the development of the calibration of the reservoir routines using a parameter learning framework. At the moment, I have only tested this approach with the linear reservoir, to simplify the implementation as it is the easiest routine.
 
 ## 2 Methods
 
