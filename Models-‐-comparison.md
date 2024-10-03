@@ -131,7 +131,7 @@ Similarly to LISFLOOD, this routine needs to specify some storage and outflow li
 | $\delta$  | Factor multiplying the 100-year inflow that defines the flood outflow ($Q_f$) | -  | 0.1     | 0.5   | 0.3 |
 | $\epsilon$ | Ratio between normal and flood outflows | -  | 0.001     | 0.999   | $\frac{Q_f}{\bar{I}}$ |
 
-The benefit of the Hanazaki model in comparison with LISFLOOD is that it enhances storing water when inflow is small. The relation between storage and outflow is now bivocal instead of univocal. This routine is able to reproduce a larger dispersion in the inflow-outflow scatter plot, whereas LISFLOOD or the linear model where mostly lines.
+The benefit of the Hanazaki model in comparison with LISFLOOD is that it enhances storing water when inflow is small. The relation between storage and outflow is now bivocal instead of univocal. This routine is able to reproduce a larger dispersion in the inflow-outflow scatter plot, whereas LISFLOOD or the linear model were mostly lines.
 
 <img src="https://github.com/casadoj/lisflood-reservoirs/blob/main/results/ResOpsUS/hanazaki/default/355_scatter_obs_sim.jpg" alt="reservoir 355" title="Linear model" width="800">
 
