@@ -19,13 +19,15 @@ The final implementation of the Hanazaki model in LISFLOOD uses 2 reservoir para
 
 ### Calibration
 
-### Benchmark
+### Parameter estimation
 
-### Random forest 1
+#### Benchmark
 
-### Random forest 2
+#### Random forest 1
 
-### Gradient boosted regression trees
+#### Random forest 2
+
+#### Gradient boosted regression trees
 
 ## Results
 
