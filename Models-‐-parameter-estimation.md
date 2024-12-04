@@ -55,7 +55,15 @@ The explanatory variables are taken either from GRanD or from the GloFAS/EFAS me
 
 The values of the two parameters were calibrated individually using the Shuffle Complex Evolution University of Arizona (SCE-UA) algorithm. The calibration used as input the reservoir inflow: observed in the case of US and Brazil, simulated in GloFAS for Mexico, simulated in EFAS for Spain. The targets of the calibration were the observed reservoir storage and outflow.
 
+![image](https://github.com/casadoj/lisflood-reservoirs/blob/pest/notebook/parameter_estimator/hanazaki/results/all/parameter_maps_bivariate.jpg)
+
+***Figure 3**. Parameter values obtained from the calibration of storage and outflow.*
+
 The reservoir with a KGE below 0.25 in either storage or outflow simulation were discarded and will not be used to train the parameter estimator.
+
+![image](https://github.com/casadoj/lisflood-reservoirs/blob/pest/notebook/parameter_estimator/hanazaki/results/all/performance_maps_bivariate.jpg)
+
+***Figure 4**. Storage and outflow performance (in terms of KGE) of the calibrated parameters.*
 
 ### Time series
 
