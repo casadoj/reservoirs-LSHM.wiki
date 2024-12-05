@@ -16,10 +16,6 @@ In the figure below, $\alpha$ tunes the value of $V_f$ and $\delta$ the value of
 
 The dataset includes reservoirs in the US (123), Mexico (59), Brazil (48) and Spain (130) included in the GRanD (Global Reservoirs and Dams) dataset and for which observed timeseries are available.
 
-![image](./images/models-pest/regulation_maps.jpg)
-
-***Figure 2**.Geographic distribution of reservoirs. The size of the dots represents the storage capacity and the colours the two regulation indices.*
-
 ### Attributes
 
 The explanatory variables are taken either from GRanD or from the GloFAS/EFAS meteorological forcings. The idea is that these variables should be available for any reservoir in GloFAS or EFAS. Highly correlated variables were removed in most cases; for instance, latitude or elevation are highly correlated with the climatic indices and were removed.
@@ -58,19 +54,19 @@ The targets in the parameter estimator model ar the reservoir model parameters. 
 
 ![image](./images/models-pest/parameter_maps_bivariate.jpg)
 
-***Figure 3**. Parameter values obtained from the **calibration of storage and outflow**.*
+***Figure 2**. Parameter values obtained from the **calibration of storage and outflow**.*
 
 The maps above show the optimised parameter values and the geographic distribution. In many cases, the calibration selected a value in one of the extremes of the search range. In contrast, the maps below show the default parameter values according to the definition by Hanazaki. The $\delta$ parameter is constant (0.3), but the $\alpha$ parameter shows  a clear geographical pattern.
 
 ![image](./images/models-pest/parameter_maps_default.jpg)
 
-***Figure 4**. **Default** parameter values according to Hanazaki's definition.*
+***Figure 3**. **Default** parameter values according to Hanazaki's definition.*
 
 Reservoirs whose performance was poor (KGE below 0.25) in either storage or outflow simulation were discarded and were not used to train the parameter estimator. The maps below show the performance in terms of storage (left) and outflow (right) obtained after calibration. There are several reservoirs in Southeast US with poor storage simulation.
 
 ![image](./images/models-pest/performance_maps_bivariate.jpg)
 
-***Figure 5**. Storage and outflow performance (in terms of KGE) of the calibrated parameters.*
+***Figure 4**. Storage and outflow performance (in terms of KGE) of the calibrated parameters.*
 
 ### Time series
 
@@ -100,7 +96,7 @@ The scatter plots below compared the parameters estimated with the two different
 
 <img src='./images/models-pest/parameter_scatter.jpg' width='800'>
 
-***Figure 6**. Comparison of the parameter values obtained in the calibration, the estimation specific to each parameter (random forest 1), and the estimation of both parameters at once (random forest 2).*
+***Figure 5**. Comparison of the parameter values obtained in the calibration, the estimation specific to each parameter (random forest 1), and the estimation of both parameters at once (random forest 2).*
 
 If the parameter estimator would perform well, the dots in the top row should align with the diagonal. That is not the case in neither of the parameters. It is interesting that the calibration selected parameter values that extend through all the parameter range, and in many caes are in one of the extremes, but both random fores models estimate values within a narrower range, particularly for $\delta$.
 
@@ -112,13 +108,13 @@ The random forest model allows us to inspect the importance of the explanatory v
 
 <img src='./images/models-pest/importance_bar_rf1.jpg' width='800'>
 
-***Figure 7**. Importance of the explanatory variables in the parameter-specific random forest.*
+***Figure 6**. Importance of the explanatory variables in the parameter-specific random forest.*
 
 <img src='./images/models-pest/importance_bar_rf2.jpg' width='450'>
 
-***Figure 8**. Importance of the explanatory variables in the random forest that estimates both parameters simultaneously.*
+***Figure 7**. Importance of the explanatory variables in the random forest that estimates both parameters simultaneously.*
 
-The importance of the variables is very similar in the random forest that only estimates $\alpha$ (left panel in Figure 7) and in the random forest that estimates both parameters (Figure 8). The most important variables are the storage capacity, the average temperature and the degree of regulation, which seem plausible. It is remarkable that the water use variables do not seem important, except for the flood control in the model that estimates $\delta$ (right panel in Figure 7). The water use is included as boolean values and this might be limiting the ability of the model to extract valuable information.
+The importance of the variables is very similar in the random forest that only estimates $\alpha$ (left panel in Figure 6) and in the random forest that estimates both parameters (Figure 7). The most important variables are the storage capacity, the average temperature and the degree of regulation, which seem plausible. It is remarkable that the water use variables do not seem important, except for the flood control in the model that estimates $\delta$ (right panel in Figure 6). The water use is included as boolean values and this might be limiting the ability of the model to extract valuable information.
 
 ### Hydrological performance
 
@@ -126,15 +122,15 @@ The Hanazaki routine was run with the estimated parameter values. The scatter pl
 
 <img src='./images/models-pest/performance_scatter.jpg' width='800'>
 
-***Figure 9**. Importance of the explanatory variables in the parameter-specific random forest.*
+***Figure 8**. Importance of the explanatory variables in the parameter-specific random forest.*
 
 The outflow performance is very insensitive to the parameter values. Except for a few cases in the bivariate calibration (right, central panel), where the performance is slightly better, the default and estimated parameters (with both random forest models) perform practically identical. I have checked the iterations in the SCE-UA calibration of the US reservoirs and the same conclusion emerges: in many reservoirs there was only sensitivity in the storage simulation. As an example, the figure below shows the evolution in performance during the three calibrations performed for reseservoir with GRanD ID 355 (US). Blue dots represent iterations in the calibration of storage, orange the calibration of outflow, and green the calibration of both storage and outflow. The outflow performance is very insentive to both the values of $\alpha$ and $\delta$.
 
 <img src='./images/models-pest/SCEUA_355.jpg' width='800'>
 
-***Figure 10**. Sensitivity of the model parameters in the calibration of storage, outflow or both for the reservoir with GRanD ID 355.*
+***Figure 9**. Sensitivity of the model parameters in the calibration of storage, outflow or both for the reservoir with GRanD ID 355.*
 
-Coming back to Figure 9, the performance in terms of storage does change depending on the parameter values. Obviusly, the best values are obtained when calibrating the parameter of each reservoir. The question is whether the default or the estimated parameter perform better (top, left panel). In the majority of reservoirs the two approaches perform similar, but there seem to be more reservoirs where the performance is improved when using the random forest estimator than reservoirs where the performance was worsened.
+Coming back to Figure 8, the performance in terms of storage does change depending on the parameter values. Obviusly, the best values are obtained when calibrating the parameter of each reservoir. The question is whether the default or the estimated parameter perform better (top, left panel). In the majority of reservoirs the two approaches perform similar, but there seem to be more reservoirs where the performance is improved when using the random forest estimator than reservoirs where the performance was worsened.
 
 ## Conclusion
 
