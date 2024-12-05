@@ -16,13 +16,14 @@ In the figure below, $\alpha$ tunes the value of $V_f$ and $\delta$ the value of
 
 The dataset includes reservoirs in the US (123), Mexico (59), Brazil (48) and Spain (130) included in the GRanD (Global Reservoirs and Dams) dataset and for which observed timeseries are available.
 
-![image](https://github.com/casadoj/lisflood-reservoirs/blob/pest/notebook/parameter_estimator/hanazaki/results/all/regulation_maps.jpg)
+![image](./images/models-pest/regulation_maps.jpg)
 
 ***Figure 2**.Geographic distribution of reservoirs. The size of the dots represents the storage capacity and the colours the two regulation indices.*
 
 ### Attributes
 
 The explanatory variables are taken either from GRanD or from the GloFAS/EFAS meteorological forcings. The idea is that these variables should be available for any reservoir in GloFAS or EFAS. Highly correlated variables were removed in most cases; for instance, latitude or elevation are highly correlated with the climatic indices and were removed.
+
 ***Table 1**. Attributes used in the parameter estimator model.*
 
 | **Group** | **Acronym** | **Description** | **Source** |
@@ -53,25 +54,29 @@ The explanatory variables are taken either from GRanD or from the GloFAS/EFAS me
 
 ### Reservoir model parameters
 
-The values of the two parameters were calibrated individually using the Shuffle Complex Evolution University of Arizona (SCE-UA) algorithm. The calibration used as input the reservoir inflow: observed in the case of US and Brazil, simulated in GloFAS for Mexico, simulated in EFAS for Spain. The targets of the calibration were the observed reservoir storage and outflow.
+The targets in the parameter estimator model ar the reservoir model parameters. The values of these two parameters were calibrated individually using the Shuffle Complex Evolution University of Arizona (SCE-UA) algorithm. The calibration used as input the reservoir inflow: observed in the case of US and Brazil, simulated in GloFAS for Mexico, simulated in EFAS for Spain. The targets of the calibration were the observed reservoir storage and outflow.
 
-![image](https://github.com/casadoj/lisflood-reservoirs/blob/pest/notebook/parameter_estimator/hanazaki/results/all/parameter_maps_bivariate.jpg)
+![image](./images/models-pest/parameter_maps_bivariate.jpg)
 
-***Figure 3**. Parameter values obtained from the calibration of storage and outflow.*
+***Figure 3**. Parameter values obtained from the **calibration of storage and outflow**.*
 
-The reservoir with a KGE below 0.25 in either storage or outflow simulation were discarded and will not be used to train the parameter estimator.
+The maps above show the optimised parameter values and the geographic distribution. In many cases, the calibration selected a value in one of the extremes of the search range. In contrast, the maps below show the default parameter values according to the definition by Hanazaki. The $\delta$ parameter is constant (0.3), but the $\alpha$ parameter shows  a clear geographical pattern.
 
-![image](https://github.com/casadoj/lisflood-reservoirs/blob/pest/notebook/parameter_estimator/hanazaki/results/all/performance_maps_bivariate.jpg)
+![image](./images/models-pest/parameter_maps_default.jpg)
 
-***Figure 4**. Storage and outflow performance (in terms of KGE) of the calibrated parameters.*
+***Figure 4**. **Default** parameter values according to Hanazaki's definition.*
+
+Reservoirs whose performance was poor (KGE below 0.25) in either storage or outflow simulation were discarded and were not used to train the parameter estimator. The maps below show the performance in terms of storage (left) and outflow (right) obtained after calibration. There are several reservoirs in Southeast US with poor storage simulation.
+
+![image](./images/models-pest/performance_maps_bivariate.jpg)
+
+***Figure 5**. Storage and outflow performance (in terms of KGE) of the calibrated parameters.*
 
 ### Time series
 
 The inflow, storage and outflow time series used in the calibration of the reservoir model parameters were used to run the Hanazaki model with the estimated parameters (inflow time series), and to assess the performance (storage and outflow time series).
 
 ## Methods
-
-### Calibration
 
 ### Parameter estimation
 
@@ -83,9 +88,13 @@ The inflow, storage and outflow time series used in the calibration of the reser
 
 #### Gradient boosted regression trees
 
+In progress.
+
 ## Results
 
 ### Parameter values
+
+
 
 ### Attribute importance
 
