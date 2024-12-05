@@ -1,20 +1,20 @@
 ## Introduction
 
-Once we have selected the Hanazaki model as the reservoir routine to be included in LISFLOOD, the challenge is how to estimate the model parameters for all the reservoirs in EFAS or GloFAS.
+Once we have selected the Hanazaki model as the reservoir routine to be included in LISFLOOD, the next task is to estimate the model parameters for all the reservoirs in EFAS or GloFAS.
 
 The final implementation of the Hanazaki model in LISFLOOD uses 2 reservoir parameters:
 
 * $\alpha$ is the fraction of the total storage that defines the flood limit. Hanazaki estimates this value as the percentile 75 of the observed timeseries of storage. As we will not have storage observation for the majority of the reservoirs, we need to find a way to estimate this parameter.
-* $\delta$ is the factor of the 100-year return discharge that defines the flood outflow. Hanazaki assumes a constant value of 0.30. The 100-year discharge can be calculated from the EFAS or GloFAS long-term run, and we will look for parameter values that optimize the model performance.
+* $\delta$ is the factor of the 100-year return discharge that defines the flood outflow. Hanazaki assumes a constant value of 0.30. The 100-year discharge can be calculated from the EFAS or GloFAS long-term run, and we will look for values of this factor that optimize the model performance.
 
-In the figure below, $\alpha$ tunes the value of $V_f$ and $\delta$ the value of $Q_f$. Indirectly, $V_f$ affects the conservative limit ($V_c=0.5 \cdot V_f$) and the emergency limit ($V_e=V_f+0.8\cdot\left(V_{tot}-V_f\right)$).
+To understand how these parameters affect the reservoir simulation, the figure below shows the scheme of the Hanazaki routine. $\alpha$ tunes the value of $V_f$ and $\delta$ the value of $Q_f$. Indirectly, $\alpha$ affects the conservative limit ($V_c=0.5 \cdot V_f$) and the emergency limit ($$V_e = V_f + 0.8 \cdot \left( V_{tot} - V_f \right)$$).
 
 ![image](https://github.com/user-attachments/assets/83340f9c-41a1-48cc-b789-edaa245f172b)
 ***Figure 1**. Scheme of the Hanazaki reservoir routine.*
 
 ## Data
 
-The dataset includes reservoirs in the US (123), Mexico (59), Brazil (48) and Spain (130) included in the GRanD (Global Reservoirs and Dams) dataset and for which observed timeseries are available.
+The dataset includes reservoirs in the US (123), Mexico (59), Brazil (48) and Spain (130) included in the GRanD (Global Reservoirs and Dams) dataset and for which observed time series are available.
 
 ### Attributes
 
@@ -50,7 +50,7 @@ The explanatory variables are taken either from GRanD or from the GloFAS/EFAS me
 
 ### Reservoir model parameters
 
-The targets in the parameter estimator model ar the reservoir model parameters. The values of these two parameters were calibrated individually using the Shuffle Complex Evolution University of Arizona (SCE-UA) algorithm. The calibration used as input the reservoir inflow: observed in the case of US and Brazil, simulated in GloFAS for Mexico, simulated in EFAS for Spain. The targets of the calibration were the observed reservoir storage and outflow.
+The targets in the parameter estimator model are the calibrated reservoir model parameters. The values of these two parameters were calibrated individually using the Shuffle Complex Evolution University of Arizona (SCE-UA) algorithm. The calibration used as input the reservoir inflow: observed in the case of US and Brazil, simulated in GloFAS for Mexico, simulated in EFAS for Spain. The targets of the calibration were the observed reservoir storage and outflow.
 
 ![image](./images/models-pest/parameter_maps_bivariate.jpg)
 
@@ -73,10 +73,6 @@ Reservoirs whose performance was poor (KGE below 0.25) in either storage or outf
 The inflow, storage and outflow time series used in the calibration of the reservoir model parameters were used to run the Hanazaki model with the estimated parameters (inflow time series), and to assess the performance (storage and outflow time series).
 
 ## Methods
-
-### Benchmark
-
-As reference, we will use the performance of the default and calibration parameters presented above. The default parameters cannot be used in EFAS6 or GloFAS5 because the definition of the $\alpha$ parameter requires time series of observed storage, which are not available for many reservoirs. 
 
 ### Parameter estimation
 
