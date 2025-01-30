@@ -94,9 +94,9 @@ The scatter plots below compared the parameters estimated with the two different
 
 ***Figure 5**. Comparison of the parameter values obtained in the calibration, the estimation specific to each parameter (random forest 1), and the estimation of both parameters at once (random forest 2).*
 
-If the parameter estimator would perform well, the dots in the top row should align with the diagonal. That is not the case in neither of the parameters. It is interesting that the calibration selected parameter values that extend through all the parameter range, and in many caes are in one of the extremes, but both random fores models estimate values within a narrower range, particularly for $\delta$.
+If the parameter estimator would perform well, the dots in the top row should align with the diagonal. That is not the case in neither of the parameters. It is interesting that the calibration selected parameter values that extend through all the parameter range, and in many cases are in one of the extremes, but both random forest models estimate values within a narrower range, particularly for $\delta$.
 
-The bottom row compares the two random forest approahces. The estimated values of $\alpha$ are practically identical, whereas there is some scatter in the estimated values of $\delta$. Overall, it seems like theres is no gain in training two models instead of just one.
+The bottom row compares the two random forest approaches. The estimated values of $\alpha$ are practically identical, whereas there is some scatter in the estimated values of $\delta$. Overall, it seems like there is no gain in training two models instead of just one.
 
 ### Attribute importance
 
