@@ -118,7 +118,7 @@ The Hanazaki routine was run with the estimated parameter values. The scatter pl
 
 <img src='./images/models-pest/performance_scatter.jpg' width='800'>
 
-***Figure 8**. Importance of the explanatory variables in the parameter-specific random forest.*
+***Figure 8**. Perfomance of the Hanazaki reservoir routine with different parameter sets: default (top row), calibrated (middle row) and estimated (bottom row).*
 
 The outflow performance is very insensitive to the parameter values. Except for a few cases in the bivariate calibration (right, central panel), where the performance is slightly better, the default and estimated parameters (with both random forest models) perform practically identical. I have checked the iterations in the SCE-UA calibration of the US reservoirs and the same conclusion emerges: in many reservoirs there was only sensitivity in the storage simulation. As an example, the figure below shows the evolution in performance during the three calibrations performed for reseservoir with GRanD ID 355 (US). Blue dots represent iterations in the calibration of storage, orange the calibration of outflow, and green the calibration of both storage and outflow. The outflow performance is very insentive to both the values of $\alpha$ and $\delta$.
 
