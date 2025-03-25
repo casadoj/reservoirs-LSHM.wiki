@@ -119,7 +119,7 @@ I_t & \text{if } I_t \geq Q_f \text{ and } V_t \geq V_e
 \end{cases}
 $$
 
-Similarly to LISFLOOD, this routine needs to specify some storage and outflow limits. In their paper they do not calibrate the model. Instead, they use default parameters to define the storage and outflow limits. On the contrary, I have developed a calibration (class [`Hanazaki_calibrator`](../src/lisfloodreservoirs/calibration/hanazaki.py)) with 5 model parameters. To be able to compare the LISFLOOD and Hanazaki routine, the definition of three of those parameters is identical between these two routines: $\alpha$, $\delta$, $\epsilon$.
+Similarly to LISFLOOD, this routine needs to specify some storage and outflow limits. In their paper they do not calibrate the model. Instead, they use default parameters to define the storage and outflow limits. On the contrary, I have developed a calibration class ([`Hanazaki_calibrator`](../src/lisfloodreservoirs/calibration/hanazaki.py)) with 5 model parameters. To be able to compare the LISFLOOD and Hanazaki routine, the definition of three of those parameters is identical between these two routines: $\alpha$, $\delta$, $\epsilon$.
 
 ***Table 3**. Calibration parameters in the Hanazaki reservoir.*
 
@@ -244,7 +244,7 @@ calibrate --config-file ./src/lisfloodreservoirs/config.yml
 
 ## 4 Results
 
-> **Note**. Results are available in _Z:/nahaUsers/casadje/datasets/reservoirs/ResOpsUS/results/_ or in the HPC in _/BGFS/DISASTER/casadje2/ResOpsUS/results/_
+> **Note**. Results are available in _Z:/nahaUsers/casadje/datasets/reservoirs/ResOpsUS/results/_ or in the HPC in _/BGFS/DISASTER/casadje/ResOpsUS/results/_
 
 ### 4.1 Linear reservoir
 
